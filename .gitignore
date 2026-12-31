@@ -1,0 +1,15 @@
+# Source-only repository: avoid committing archives, backups or local credentials.
+FamilyRoots-backup-*.json
+FamilyRoots-match-*.json
+*.ged
+*.sqlite*
+*.db
+*.pem
+*.key
+.env*
+*.zip
+__pycache__/
+.playwright/
+node_modules/
+preview.png
+mobile-preview.png
